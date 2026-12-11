@@ -29,7 +29,7 @@ export default function Card({ title, text, image }: Props) {
             <p>{text}</p>
             <p>{randomWord}</p>
             <p>Amount of clicks {counter}</p>
-            <button onClick={(e) => {
+            <button onClick={() => {
                 setRandom(Math.random());
             }}>Change Image</button>
         </div>
