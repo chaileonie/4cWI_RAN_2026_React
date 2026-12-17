@@ -1,7 +1,6 @@
 import { useState } from 'react'
-import Pictures from './Components/Pictures.tsx'
-import styles from './App.module.css'
-import Header from './Components/Header.tsx'
+
+import School from './Components/School.tsx'
 
 
 function App() {
@@ -10,11 +9,8 @@ function App() {
   return (
     <>
 
-      <Header />
-
-      <Pictures />
-
-
+      <School name="My School" subjects={['Mathe', 'Englisch', 'Deutsch']} />
+      <School name="My School 2" subjects={['Mathe', 'Englisch', 'Deutsch']} />
     </>
   )
 }
